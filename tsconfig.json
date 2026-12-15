@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "types": ["node"],
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,    // Required if your IDE flags a type error
+    "esModuleInterop": true       // Allows the 'import x from' default syntax
+  }
+}
+
+
+
